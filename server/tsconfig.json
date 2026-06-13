@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "types": ["node"],
+
+    /* Colyseus @colyseus/schema 3.x uses legacy decorators to mark synced fields.
+       useDefineForClassFields MUST be false, or class-field initializers shadow the
+       prototype accessors the decorators install and state never syncs. */
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false
+  },
+  "include": ["src"]
+}

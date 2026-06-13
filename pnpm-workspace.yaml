@@ -1,0 +1,8 @@
+packages:
+  - web
+  - server
+# Allow these native/optional build scripts to run (pnpm 11 blocks build scripts by default).
+# esbuild: native binary used by Vite/tsx. msgpackr-extract: optional accel for Colyseus' msgpackr.
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: true

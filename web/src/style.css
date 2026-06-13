@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* The page is just a frame for the canvas; the game owns the pixels. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0b0e14;
+  overflow: hidden;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* Center the game in the viewport so it floats off the top edge (with a safety pad on
+   short windows). #stage is sized to the canvas; the HUD is positioned over it. */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+#stage {
+  position: relative;
+}
+
+#game {
+  display: block;
+}
+
+/* HUD overlay: plain DOM + Tailwind, drawn on top of the canvas (stack.md: no React in the game). */
+#hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0.5rem 0.75rem;
+  pointer-events: none;
+  color: #d7dce5;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  /* Dark fade so the text stays readable over the brick wall border behind it. */
+  background: linear-gradient(to bottom, rgba(8, 10, 15, 0.92) 0%, rgba(8, 10, 15, 0.6) 60%, rgba(8, 10, 15, 0) 100%);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}

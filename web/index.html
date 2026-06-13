@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driftdelve</title>
+  </head>
+  <body>
+    <!-- #stage is sized to the canvas and centered in the viewport, so the game floats off
+         the top edge. The HUD is an overlay positioned over the canvas's top (no React). -->
+    <div id="stage">
+      <canvas id="game"></canvas>
+      <div id="hud"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
