@@ -79,5 +79,7 @@ docs/     architecture + game-design notes, screenshots
   `assets/kenney_tinyDungeon/License.txt`.
 - **Code:** add your own `LICENSE` (MIT is a good default for an open repo). The code here is original.
 
-Built as a worked example of *vibe engineering* — building a real, tested, server-authoritative game you
-actually understand and own.
+Built as the worked example for the **[ExcaliburJS Vibe Companion](https://github.com/CurtisSlone/ExcaliburJS-Vibe-Companion)**
+— a free, reusable library of patterns for building tested, server-authoritative browser games. The room,
+core loop, collision, state-machine, input, procedural-generation, and difficulty-director patterns in that
+repo were harvested from this build.
